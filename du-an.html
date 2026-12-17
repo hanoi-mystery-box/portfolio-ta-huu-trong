@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Dự án · Portfolio Tạ Hữu Trọng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#noi-dung">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span>Trọng</span>
+      <span class="brand-sub">Quản lý thông tin</span>
+    </a>
+    <nav class="site-nav" aria-label="Trang chính">
+      <a href="index.html">Giới thiệu</a>
+      <a href="du-an.html" aria-current="page">Dự án</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <main id="noi-dung">
+    <div class="page-intro">
+      <p class="eyebrow">Nhập môn Công nghệ số và Ứng dụng trí tuệ nhân tạo</p>
+      <h1 id="muc-luc">Sáu bài thực hành</h1>
+      <p>Có 41 ảnh minh chứng trong sáu bài. Chọn bài để xem cách làm và bấm vào ảnh để phóng to.</p>
+    </div>
+
+    <nav class="toc-nav" aria-label="Mục lục sáu bài thực hành">
+      <div class="index-grid">
+        <a class="index-item" href="#bai-1">
+          <span class="index-num">01</span>
+          <span class="index-text">
+            <span class="index-label">Bài 1</span>
+            <span class="index-title">Tệp và thư mục</span>
+          </span>
+        </a>
+        <a class="index-item" href="#bai-2">
+          <span class="index-num">02</span>
+          <span class="index-text">
+            <span class="index-label">Bài 2</span>
+            <span class="index-title">Tìm và đánh giá nguồn học thuật</span>
+          </span>
+        </a>
+        <a class="index-item" href="#bai-3">
+          <span class="index-num">03</span>
+          <span class="index-text">
+            <span class="index-label">Bài 3</span>
+            <span class="index-title">Viết câu lệnh để học Triết học</span>
+          </span>
+        </a>
+        <a class="index-item" href="#bai-4">
+          <span class="index-num">04</span>
+          <span class="index-text">
+            <span class="index-label">Bài 4</span>
+            <span class="index-title">Hợp tác làm poster về AI</span>
+          </span>
+        </a>
+        <a class="index-item" href="#bai-5">
+          <span class="index-num">05</span>
+          <span class="index-text">
+            <span class="index-label">Bài 5</span>
+            <span class="index-title">Pomodoro cho sinh viên</span>
+          </span>
+        </a>
+        <a class="index-item" href="#bai-6">
+          <span class="index-num">06</span>
+          <span class="index-text">
+            <span class="index-label">Bài 6</span>
+            <span class="index-title">Sử dụng AI có trách nhiệm</span>
+          </span>
+        </a>
+      </div>
+      <a class="project-slide-link" href="#xem-pomodoro">Xem nhanh 5 slide Pomodoro <span aria-hidden="true">→</span></a>
+    </nav>
+
+    <!-- BÀI 1 -->
+    <article class="project-article" id="bai-1">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 1 &middot; Mục 1.4 &middot; Bài tập 1</p>
+        <h2>Tệp và thư mục</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Quản lý một tệp qua nhiều lần đổi tên, sao chép và di chuyển mà vẫn xác định được bản
+              nào cần giữ.</p>
+          </div>
+
+          <p>Từ thư mục thực hành trên Windows, tôi tạo GhiChu.txt, đổi tên thành GhiChuQuanTrong.txt rồi sao chép vào
+            TaiLieu. Tôi tạo riêng DiChuyen.txt để thực hành cắt và dán vào TaiLieu.</p>
+
+          <h3>Từ bài thực hành sang hồ sơ học tập</h3>
+          <p>Tôi sẽ tách <code>01_Nguon</code>, <code>02_BanThao</code> và <code>03_BanNop</code>. Thư mục cuối chỉ chứa
+            bản đã kiểm tra. Nhờ vậy, khi chia sẻ sản phẩm, tôi không gửi nhầm ghi chú riêng hay bản nháp.</p>
+
+          <h3>Vì sao tách thành hai thư mục?</h3>
+          <p>Thư mục gốc chứa tệp đang làm. TaiLieu tập hợp các tài liệu đã chọn. Sau thao tác sao chép, phải thấy cả
+            bản gốc và bản sao. Sau khi di chuyển, tệp chỉ còn tại đích.</p>
+          <p>Với tài liệu học tập, tôi đề xuất tên <code>Bai02_DanhGiaNguon_v02.docx</code>. Mã bài giúp sắp xếp, phần
+            giữa cho biết nội dung và số phiên bản phân biệt hai lần sửa.</p>
+
+          <div class="links">
+            <a href="bai-1.pdf">Xem bài 1 dạng PDF</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-title="Bài 1">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 1</span>
+            <span>17 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 1">
+            <img class="gallery-main-img" src="anh/b1-01.png" alt="Biểu tượng File Explorer trên thanh tác vụ Windows">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">Biểu tượng File Explorer trên thanh tác vụ Windows
+          </figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 1">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 17</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 1">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 1">
+            <button type="button" class="thumb is-active" aria-pressed="true"
+              aria-label="Bài 1 - Ảnh 1: Biểu tượng File Explorer trên thanh tác vụ Windows" data-src="anh/b1-01.png"
+              data-caption="Biểu tượng File Explorer trên thanh tác vụ Windows">
+              <img src="anh/b1-01.png" alt="Biểu tượng File Explorer trên thanh tác vụ Windows">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 2: Ổ đĩa C: trong mục PC này" data-src="anh/b1-02.png"
+              data-caption="Ổ đĩa C: trong mục PC này">
+              <img src="anh/b1-02.png" alt="Ổ đĩa C: trong mục PC này">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 3: Thư mục tài liệu trong ổ C:" data-src="anh/b1-03.png"
+              data-caption="Thư mục tài liệu trong ổ C:">
+              <img src="anh/b1-03.png" alt="Thư mục tài liệu trong ổ C:">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 4: Thư mục thực hành vừa tạo (đã ẩn tên riêng)" data-src="anh/b1-04.png"
+              data-caption="Thư mục thực hành vừa tạo (đã ẩn tên riêng)">
+              <img src="anh/b1-04.png" alt="Thư mục thực hành vừa tạo (đã ẩn tên riêng)">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 5: File Explorer báo thư mục thực hành còn trống" data-src="anh/b1-05.png"
+              data-caption="File Explorer báo thư mục thực hành còn trống">
+              <img src="anh/b1-05.png" alt="File Explorer báo thư mục thực hành còn trống">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 6: Tệp văn bản mới có tên GhiChu.txt" data-src="anh/b1-06.png"
+              data-caption="Tệp văn bản mới có tên GhiChu.txt">
+              <img src="anh/b1-06.png" alt="Tệp văn bản mới có tên GhiChu.txt">
+              <span class="thumb-index" aria-hidden="true">6</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 7: Tên mới của tệp là GhiChuQuanTrong.txt" data-src="anh/b1-07.png"
+              data-caption="Tên mới của tệp là GhiChuQuanTrong.txt">
+              <img src="anh/b1-07.png" alt="Tên mới của tệp là GhiChuQuanTrong.txt">
+              <span class="thumb-index" aria-hidden="true">7</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 8: Tệp đã đổi tên và thư mục con TaiLieu" data-src="anh/b1-08.png"
+              data-caption="Tệp đã đổi tên và thư mục con TaiLieu">
+              <img src="anh/b1-08.png" alt="Tệp đã đổi tên và thư mục con TaiLieu">
+              <span class="thumb-index" aria-hidden="true">8</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 9: Chọn thư mục đích TaiLieu để sao chép tệp" data-src="anh/1-3.jpg"
+              data-caption="Chọn thư mục đích TaiLieu để sao chép tệp">
+              <img src="anh/1-3.jpg" alt="Chọn thư mục đích TaiLieu để sao chép tệp">
+              <span class="thumb-index" aria-hidden="true">9</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 10: Bản sao GhiChuQuanTrong.txt trong TaiLieu" data-src="anh/1-3c.jpg"
+              data-caption="Bản sao GhiChuQuanTrong.txt trong TaiLieu">
+              <img src="anh/1-3c.jpg" alt="Bản sao GhiChuQuanTrong.txt trong TaiLieu">
+              <span class="thumb-index" aria-hidden="true">10</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 11: Mục Dichuyen.txt ở thư mục gốc. Windows ghi loại là “Thư mục tệp”."
+              data-src="anh/b1-11.png"
+              data-caption="Mục Dichuyen.txt ở thư mục gốc. Windows ghi loại là “Thư mục tệp”.">
+              <img src="anh/b1-11.png" alt="Mục Dichuyen.txt ở thư mục gốc. Windows ghi loại là “Thư mục tệp”.">
+              <span class="thumb-index" aria-hidden="true">11</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 12: Chọn Dichuyen.txt ở thư mục gốc để di chuyển" data-src="anh/1-3b.jpg"
+              data-caption="Chọn Dichuyen.txt ở thư mục gốc để di chuyển">
+              <img src="anh/1-3b.jpg" alt="Chọn Dichuyen.txt ở thư mục gốc để di chuyển">
+              <span class="thumb-index" aria-hidden="true">12</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 13: GhiChuQuanTrong.txt và thư mục Dichuyen.txt cùng xuất hiện trong TaiLieu"
+              data-src="anh/b1-13.png"
+              data-caption="GhiChuQuanTrong.txt và thư mục Dichuyen.txt cùng xuất hiện trong TaiLieu">
+              <img src="anh/b1-13.png" alt="GhiChuQuanTrong.txt và thư mục Dichuyen.txt cùng xuất hiện trong TaiLieu">
+              <span class="thumb-index" aria-hidden="true">13</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 14: Lệnh Xóa bỏ trên menu của tệp ghi chú" data-src="anh/b1-14.png"
+              data-caption="Lệnh Xóa bỏ trên menu của tệp ghi chú">
+              <img src="anh/b1-14.png" alt="Lệnh Xóa bỏ trên menu của tệp ghi chú">
+              <span class="thumb-index" aria-hidden="true">14</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 15: Hộp thoại xác nhận xóa vĩnh viễn thư mục Dichuyen.txt"
+              data-src="anh/b1-15.png" data-caption="Hộp thoại xác nhận xóa vĩnh viễn thư mục Dichuyen.txt">
+              <img src="anh/b1-15.png" alt="Hộp thoại xác nhận xóa vĩnh viễn thư mục Dichuyen.txt">
+              <span class="thumb-index" aria-hidden="true">15</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 16: Thuộc tính tệp ghi chú trong Thùng rác và nút Khôi phục"
+              data-src="anh/b1-16.png" data-caption="Thuộc tính tệp ghi chú trong Thùng rác và nút Khôi phục">
+              <img src="anh/b1-16.png" alt="Thuộc tính tệp ghi chú trong Thùng rác và nút Khôi phục">
+              <span class="thumb-index" aria-hidden="true">16</span>
+
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 1 - Ảnh 17: Tệp ghi chú xuất hiện lại bên cạnh thư mục Dichuyen.txt"
+              data-src="anh/b1-17.png" data-caption="Tệp ghi chú xuất hiện lại bên cạnh thư mục Dichuyen.txt">
+              <img src="anh/b1-17.png" alt="Tệp ghi chú xuất hiện lại bên cạnh thư mục Dichuyen.txt">
+              <span class="thumb-index" aria-hidden="true">17</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </article>
+
+    <!-- BÀI 2 -->
+    <article class="project-article" id="bai-2">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 2 &middot; Mục 2.4 &middot; Bài tập 2</p>
+        <h2>Tìm và đánh giá nguồn học thuật</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Tìm hiểu cách thư viện quản lý quyền truy cập và kiểm tra nguồn về sự cố Thư viện Anh
+              năm 2023.</p>
+          </div>
+
+          <p>Tôi bắt đầu bằng Google Scholar, sau đó đối chiếu kết quả với trang tạp chí và kho tiêu chuẩn NIST. Một tài
+            liệu có thể phù hợp để giải thích mô hình truy cập nhưng không chứng minh được nguyên nhân của một sự cố cụ
+            thể.</p>
+
+          <h3>Hai truy vấn thử lại</h3>
+          <div class="query-box">
+            <a
+              href="https://www.google.com/search?q=%22British%20Library%22%20(ransomware%20OR%20%22cyber%20attack%22)%20-fiction%20after%3A2022-12-31">“British
+              Library” (ransomware OR “cyber attack”) -fiction after:2022-12-31</a>
+          </div>
+          <p>Ngoặc kép giữ tên riêng, OR mở rộng cách gọi, dấu trừ loại bớt kết quả về tiểu thuyết và after: giới hạn
+            thời gian.</p>
+
+          <div class="query-box">
+            <a
+              href="https://www.google.com/search?q=site%3Anvlpubs.nist.gov%20filetype%3Apdf%20%22800-207A%22%20%22Access%20Control%22">site:nvlpubs.nist.gov
+              filetype:pdf “800-207A” “Access Control”</a>
+          </div>
+          <p>Lọc tên miền và PDF vẫn trả về cả bản dự thảo. Tôi đối chiếu mã và ngày trên <a
+              href="https://csrc.nist.gov/pubs/sp/800/207/a/final">trang công bố cuối cùng</a>.</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nguồn</th>
+                  <th>Giá trị và giới hạn</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="https://ital.corejournals.org/index.php/ital/article/view/17112">Houghton và cộng sự</a>
+                  </td>
+                  <td>Bài trên ITAL, 2025. Dùng bản tạp chí thay cho mô tả bản thảo trong báo cáo.</td>
+                </tr>
+                <tr>
+                  <td><a href="https://crl.acrl.org/index.php/crl/article/view/26408">Moira Fiscus</a></td>
+                  <td>Góc nhìn nghiệp vụ thư viện. Tách tác giả khỏi tên kho lưu trữ.</td>
+                </tr>
+                <tr>
+                  <td>NIST SP 800-207A</td>
+                  <td>Tài liệu về kiểm soát truy cập, không phải báo cáo điều tra sự cố.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="links">
+            <a href="bai-2.pdf">Xem bài 2 dạng PDF</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-title="Bài 2">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 2</span>
+            <span>05 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 2">
+            <img class="gallery-main-img" src="anh/2-scholar.jpg"
+              alt="Google Scholar · Kết quả tìm kiếm về sự cố Thư viện Anh">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">Google Scholar · Kết quả tìm kiếm về sự cố Thư viện Anh
+          </figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 2">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 5</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 2">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 2">
+            <button type="button" class="thumb is-active" aria-pressed="true"
+              aria-label="Bài 2 - Ảnh 1: Kết quả sự cố Thư viện Anh" data-src="anh/2-scholar.jpg"
+              data-caption="Google Scholar · Kết quả tìm kiếm về sự cố Thư viện Anh">
+              <img src="anh/2-scholar.jpg" alt="Google Scholar · Kết quả tìm kiếm về sự cố Thư viện Anh">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 2 - Ảnh 2: Quản lý truy cập thư viện" data-src="anh/2-iam.jpg"
+              data-caption="Google Scholar · Kết quả tài liệu về quản lý định danh và truy cập thư viện">
+              <img src="anh/2-iam.jpg"
+                alt="Google Scholar · Kết quả tài liệu về quản lý định danh và truy cập thư viện">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 2 - Ảnh 3: Houghton và cộng sự"
+              data-src="anh/2-2.jpg" data-caption="Bài báo của Houghton và cộng sự trên tạp chí ITAL">
+              <img src="anh/2-2.jpg" alt="Bài báo của Houghton và cộng sự trên tạp chí ITAL">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 2 - Ảnh 4: Moira Fiscus"
+              data-src="anh/2-3.jpg" data-caption="Bài viết của Moira Fiscus dưới góc nhìn nghiệp vụ thư viện">
+              <img src="anh/2-3.jpg" alt="Bài viết của Moira Fiscus dưới góc nhìn nghiệp vụ thư viện">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 2 - Ảnh 5: Tiêu chuẩn NIST"
+              data-src="anh/2-1.jpg" data-caption="Tiêu chuẩn NIST SP 800-207A về mô hình kiểm soát truy cập">
+              <img src="anh/2-1.jpg" alt="Tiêu chuẩn NIST SP 800-207A về mô hình kiểm soát truy cập">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </article>
+
+    <!-- BÀI 3 -->
+    <article class="project-article" id="bai-3">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 3 &middot; Mục 3.4 &middot; Bài tập 2</p>
+        <h2>Viết câu lệnh để học Triết học</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Kiểm tra xem cách đặt câu hỏi thay đổi khả năng giải thích khái niệm của AI như thế nào.
+            </p>
+          </div>
+
+          <p>Tôi giữ nguyên khái niệm phép biện chứng duy vật và lần lượt bổ sung đối tượng, cách trình bày và yêu cầu
+            kiểm tra mức độ hiểu.</p>
+
+          <details class="test" open>
+            <summary>Thử lại trên Antigravity &middot; 3 đầu ra</summary>
+            <p>Ba câu lệnh trong cùng một lượt, mỗi câu trả lời giới hạn 60 từ. Dưới đây là các đoạn trích.</p>
+            <p><b>A &middot; Hỏi trực tiếp.</b> “nghiên cứu thế giới vật chất trong mối liên hệ phổ biến và sự vận động,
+              phát triển không ngừng”</p>
+            <p><b>B &middot; Yêu cầu giảng viên nêu định nghĩa, đặc điểm, ví dụ.</b> “Sinh viên tích lũy tri thức
+              (lượng) để chuyển hóa năng lực (chất).”</p>
+            <p><b>C &middot; Đổi người đọc và yêu cầu tương tác.</b> “Theo em, nếu cạn nước, khu rừng sẽ biến đổi thế
+              nào?”</p>
+            <p>Vai trò và mẫu trình bày định hướng cách mô hình chọn từ và tổ chức đầu ra. C giúp kiểm tra khả năng vận
+              dụng. Hình ảnh khu rừng chỉ là minh họa, chưa thể thay cho định nghĩa. Vì thử chung một lượt, ba câu trả
+              lời có thể ảnh hưởng lẫn nhau.</p>
+          </details>
+
+          <h3>Cùng một chủ đề, hai cách hỏi</h3>
+          <blockquote>Hãy giải thích cho tôi hiểu về phép biện chứng duy vật.</blockquote>
+          <p>Theo phần so sánh trong báo cáo, câu trả lời đầu thiên về định nghĩa và dùng nhiều thuật ngữ.</p>
+
+          <blockquote>Giải thích cho học sinh trung học qua hình ảnh một khu rừng. Liên hệ với định nghĩa triết học rồi
+            đặt một câu hỏi tương tác.</blockquote>
+          <p>Ở lần thử lại, ChatGPT dùng cây, đất, nước và ánh sáng để diễn giải mối liên hệ. Câu hỏi cuối yêu cầu dự
+            đoán điều gì xảy ra khi một thành phần thay đổi. Giới hạn người đọc và định dạng khiến câu trả lời dễ kiểm
+            tra hơn, nhưng ví dụ vẫn cần đối chiếu với giáo trình.</p>
+          <p>Ảnh là lần thực hành mới. Tác vụ tóm tắt dùng một đoạn minh họa ngắn.</p>
+
+          <div class="links">
+            <a href="bai-3.pdf">Xem bài 3 dạng PDF</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-title="Bài 3">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 3</span>
+            <span>04 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 3">
+            <img class="gallery-main-img" src="anh/3-2.jpg" alt="ChatGPT · Lần thử lại với ví dụ khu rừng">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">ChatGPT · Lần thử lại với ví dụ khu rừng</figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 3">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 4</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 3">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 3">
+            <button type="button" class="thumb is-active" aria-pressed="true" aria-label="Bài 3 - Ảnh 1: Ví dụ khu rừng"
+              data-src="anh/3-2.jpg" data-caption="ChatGPT · Lần thử lại với ví dụ khu rừng">
+              <img src="anh/3-2.jpg" alt="ChatGPT · Lần thử lại với ví dụ khu rừng">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 3 - Ảnh 2: Tóm tắt đoạn trích"
+              data-src="anh/3-0.jpg"
+              data-caption="Tác vụ tóm tắt đoạn trích triết học thành chủ đề, luận điểm và khái niệm chính">
+              <img src="anh/3-0.jpg"
+                alt="Tác vụ tóm tắt đoạn trích triết học thành chủ đề, luận điểm và khái niệm chính">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 3 - Ảnh 3: Câu hỏi theo thang Bloom" data-src="anh/3-3.jpg"
+              data-caption="Tạo bộ câu hỏi ôn tập Triết học theo thang nhận thức Bloom">
+              <img src="anh/3-3.jpg" alt="Tạo bộ câu hỏi ôn tập Triết học theo thang nhận thức Bloom">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 3 - Ảnh 4: Đáp án và thang điểm"
+              data-src="anh/3-4.jpg" data-caption="Đáp án chi tiết và thang điểm cho phần câu hỏi vận dụng">
+              <img src="anh/3-4.jpg" alt="Đáp án chi tiết và thang điểm cho phần câu hỏi vận dụng">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </article>
+
+    <!-- BÀI 4 -->
+    <article class="project-article" id="bai-4">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 4 &middot; Mục 4.4 &middot; Bài tập 3</p>
+        <h2>Hợp tác làm poster về AI</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Theo dõi đầu việc cá nhân trong dự án năm thành viên về ứng dụng AI trong giao tiếp và
+              hợp tác.</p>
+          </div>
+
+          <p>Bảng Google Sheets chia dự án thành chín việc. Phần của tôi gồm phác thảo bố cục (05), thiết kế cùng một
+            thành viên khác (06) và hoàn thiện bản xuất (08). Tôi đối chiếu lịch của nhóm với hai thẻ thiết kế trên
+            Trello.</p>
+
+          <h3>Quy trình đề xuất cho lần tới</h3>
+          <p>Đặt hạn nội bộ sớm một ngày. Thêm danh sách kiểm tra về nguồn ảnh, dấu tiếng Việt và kích thước xuất. Chỉ
+            chuyển từ “Chờ duyệt” sang “Hoàn thành” khi người rà soát đã xác nhận. Nếu có thay đổi, đối chiếu phiên bản
+            theo ngày để tránh sửa nhầm bản. Khi áp dụng checklist duyệt poster, nhóm có thể đề xuất phân rõ người phụ
+            trách và hạn nội bộ cho từng mục từ kiểm nguồn ảnh, rà sửa lỗi đến ký duyệt bản cuối trước khi xuất tệp.</p>
+
+          <h3>Khi nội dung chưa chốt</h3>
+          <p>Ngày 13–14/11, khâu biên tập và phác thảo trùng nhau. Có thể dựng khung trước, nhưng cần chốt số chữ và
+            nguồn minh họa trước khi dàn trang. Nếu nội dung thay đổi, tôi muốn dùng một tài liệu gốc và đánh dấu đoạn
+            cần sửa thay vì gửi thêm bản sao.</p>
+          <p>Tôi xem phiên bản ngày 15/11 để đối chiếu mốc bàn giao. Khi xuất bản, tôi chỉ giữ cột công việc để bảo vệ
+            thông tin của nhóm. Hai thẻ Trello cho thấy tên công việc. Các ảnh này chưa đủ để xác nhận số lần cập nhật,
+            bình luận Slack hay quy tắc tự động hóa.</p>
+          <p>Ảnh chụp giao diện cuộc gọi trực tuyến minh họa thêm kênh trao đổi từ xa khi phối hợp, nhưng hình ảnh này
+            không dùng để xác định danh tính người tham gia, thời điểm gọi, thành phần nhóm dự án hay nội dung trao đổi
+            cụ thể.</p>
+
+          <div class="links">
+            <a href="bai-4.pdf">Xem bài 4 dạng PDF</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-gallery="bai-4" data-title="Bài 4">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 4</span>
+            <span>05 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 4">
+            <img class="gallery-main-img" src="anh/4-sheetFinal.jpg" alt="Google Sheets · Chín đầu việc của nhóm">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">Google Sheets · Chín đầu việc của nhóm</figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 4">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 5</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 4">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 4">
+            <button type="button" class="thumb is-active" aria-pressed="true"
+              aria-label="Bài 4 - Ảnh 1: Chín việc trên Google Sheets" data-src="anh/4-sheetFinal.jpg"
+              data-caption="Google Sheets · Chín đầu việc của nhóm">
+              <img src="anh/4-sheetFinal.jpg" alt="Google Sheets · Chín đầu việc của nhóm">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 4 - Ảnh 2: Hai thẻ trên Trello"
+              data-src="anh/4-trello2.jpg"
+              data-caption="Trello · Hai thẻ công việc thiết kế và hoàn thiện bản xuất poster">
+              <img src="anh/4-trello2.jpg" alt="Trello · Hai thẻ công việc thiết kế và hoàn thiện bản xuất poster">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 4 - Ảnh 3: Nội dung trên Google Docs" data-src="anh/4-doc.jpg"
+              data-caption="Google Docs · Bản thảo nội dung ứng dụng AI trong giao tiếp và hợp tác">
+              <img src="anh/4-doc.jpg" alt="Google Docs · Bản thảo nội dung ứng dụng AI trong giao tiếp và hợp tác">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 4 - Ảnh 4: Thư mục Google Drive"
+              data-src="anh/4-drive.jpg" data-caption="Google Drive · Tổ chức thư mục lưu trữ chung của dự án">
+              <img src="anh/4-drive.jpg" alt="Google Drive · Tổ chức thư mục lưu trữ chung của dự án">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 4 - Ảnh 5: Cuộc gọi trực tuyến 6 người tham gia" data-src="anh/4-hop-truc-tuyen.png"
+              data-caption="Ảnh chụp màn hình cuộc gọi trực tuyến. Bộ đếm trong giao diện hiển thị 6 người tham gia.">
+              <img src="anh/4-hop-truc-tuyen.png"
+                alt="Ảnh chụp màn hình cuộc gọi trực tuyến. Bộ đếm trong giao diện hiển thị 6 người tham gia.">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </article>
+
+    <!-- BÀI 5 -->
+    <article class="project-article" id="bai-5">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 5 &middot; Mục 5.4 &middot; Bài tập 2</p>
+        <h2>Pomodoro cho sinh viên</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Biến hướng dẫn quản lý thời gian thành một bộ năm slide gắn với công việc của sinh viên
+              Quản lý thông tin.</p>
+          </div>
+
+          <p>Từ yêu cầu viết nội dung chung, tôi thu hẹp thành năm khối ngắn. Ví dụ cụ thể là rà năm bản ghi Zotero
+            trong 25 phút, so sánh hai nghiên cứu trong 50 phút hoặc cùng sửa tài liệu trong một phiên nhóm.</p>
+
+          <h3>Chọn nhịp theo đầu việc</h3>
+          <p>Với trích dẫn, mỗi bản ghi có thể kiểm tra độc lập. Khi viết tổng quan, cần đủ thời gian đọc lại hai lập
+            luận trước khi kết nối chúng. Vì thế bộ slide dùng cả nhịp 25/5 và 50/10. Đây là phương án thử nghiệm, không
+            phải thời lượng tối ưu cho mọi người.</p>
+          <p>Tư liệu gồm cẩm nang Google Docs có sẵn và bộ PowerPoint dựng lại. Ảnh câu lệnh ghi lần thử mới trên
+            ChatGPT, không xác nhận quy trình Gemini và Canva hay tỷ lệ đóng góp cá nhân nêu trong báo cáo cũ.</p>
+
+          <div class="links">
+            <a href="bai-5.pdf">Xem bài 5 dạng PDF</a>
+            <a href="#xem-pomodoro">Xem bộ slide Pomodoro</a>
+            <a href="pomodoro.pptx">Tải PowerPoint</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-gallery="bai-5" data-title="Bài 5">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 5</span>
+            <span>05 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 5">
+            <img class="gallery-main-img" src="anh/5-4.jpg"
+              alt="PowerPoint · Bộ năm slide làm lại từ nội dung Pomodoro">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">PowerPoint · Bộ năm slide làm lại từ nội dung Pomodoro
+          </figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 5">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 5</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 5">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 5">
+            <button type="button" class="thumb is-active" aria-pressed="true"
+              aria-label="Bài 5 - Ảnh 1: Bộ 5 slide Pomodoro" data-src="anh/5-4.jpg"
+              data-caption="PowerPoint · Bộ năm slide làm lại từ nội dung Pomodoro">
+              <img src="anh/5-4.jpg" alt="PowerPoint · Bộ năm slide làm lại từ nội dung Pomodoro">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 5 - Ảnh 2: Bảng nhịp học trên Google Docs" data-src="anh/5-doc2.jpg"
+              data-caption="Google Docs · Bảng tùy biến nhịp học Pomodoro 25/5 và 50/10">
+              <img src="anh/5-doc2.jpg" alt="Google Docs · Bảng tùy biến nhịp học Pomodoro 25/5 và 50/10">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 5 - Ảnh 3: Prompt tối ưu"
+              data-src="anh/5-3.jpg"
+              data-caption="ChatGPT · Câu lệnh tối ưu rút gọn nội dung thành năm khối cho sinh viên Quản lý thông tin">
+              <img src="anh/5-3.jpg"
+                alt="ChatGPT · Câu lệnh tối ưu rút gọn nội dung thành năm khối cho sinh viên Quản lý thông tin">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 5 - Ảnh 4: Câu trả lời có quy tắc 3-2-1" data-src="anh/5-3c.jpg"
+              data-caption="ChatGPT · Câu trả lời chi tiết kèm quy tắc chuẩn bị 3-2-1">
+              <img src="anh/5-3c.jpg" alt="ChatGPT · Câu trả lời chi tiết kèm quy tắc chuẩn bị 3-2-1">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 5 - Ảnh 5: Slide cuối quy tắc chuẩn bị" data-src="anh/5-5.jpg"
+              data-caption="PowerPoint · Slide cuối trình bày quy tắc chuẩn bị trước giờ học">
+              <img src="anh/5-5.jpg" alt="PowerPoint · Slide cuối trình bày quy tắc chuẩn bị trước giờ học">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+
+      <section class="slide-deck-section" id="xem-pomodoro" aria-labelledby="tieu-de-xem-pomodoro">
+        <div class="slide-deck-head">
+          <div>
+            <h3 id="tieu-de-xem-pomodoro">Xem bộ slide Pomodoro</h3>
+            <p class="slide-deck-note">Dùng nút Trước / Tiếp, phím mũi tên trái / phải hoặc chọn trang bên dưới để
+              chuyển slide.</p>
+          </div>
+          <div class="slide-deck-actions">
+            <a class="gallery-raw-link" href="anh/pomodoro/slide-1.png" target="_blank" rel="noopener">Mở ảnh kích thước
+              gốc</a>
+            <a href="pomodoro.pptx">Tải PowerPoint (.pptx)</a>
+          </div>
+        </div>
+
+        <figure class="gallery slide-deck" data-gallery="pomodoro-slides" data-title="Bộ slide Pomodoro">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Bộ slide PowerPoint &middot; Pomodoro</span>
+            <span>05 slide</span>
+          </div>
+          <button type="button" class="gallery-stage slide-stage" aria-label="Phóng to slide đang xem của bộ Pomodoro">
+            <img class="gallery-main-img" src="anh/pomodoro/slide-1.png"
+              alt="Slide 1: Học tập với Pomodoro (25 phút tập trung, 5 phút nghỉ)">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <div class="slide-meta-bar">
+            <figcaption class="gallery-caption" aria-live="polite">Slide 1: Học tập với Pomodoro &middot; 25 phút tập
+              trung, 5 phút nghỉ</figcaption>
+            <a class="slide-orig-inline gallery-orig-link" href="anh/pomodoro/slide-1.png" target="_blank"
+              rel="noopener">Xem ảnh gốc (1 / 5)</a>
+          </div>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Slide trước của bộ Pomodoro">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 5</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Slide tiếp theo của bộ Pomodoro">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn slide trong bộ Pomodoro">
+            <button type="button" class="thumb is-active" aria-pressed="true" aria-label="Slide 1: Học tập với Pomodoro"
+              data-src="anh/pomodoro/slide-1.png"
+              data-caption="Slide 1: Học tập với Pomodoro · 25 phút tập trung, 5 phút nghỉ">
+              <img src="anh/pomodoro/slide-1.png" alt="Slide 1: Học tập với Pomodoro · 25 phút tập trung, 5 phút nghỉ">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Slide 2: Biên mục tài liệu"
+              data-src="anh/pomodoro/slide-2.png"
+              data-caption="Slide 2: Biên mục tài liệu · 25 phút rà soát Zotero, 5 phút nghỉ">
+              <img src="anh/pomodoro/slide-2.png"
+                alt="Slide 2: Biên mục tài liệu · 25 phút rà soát Zotero, 5 phút nghỉ">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Slide 3: Viết tổng quan"
+              data-src="anh/pomodoro/slide-3.png"
+              data-caption="Slide 3: Viết tổng quan · 50 phút đọc và so sánh hai bài, 10 phút nghỉ">
+              <img src="anh/pomodoro/slide-3.png"
+                alt="Slide 3: Viết tổng quan · 50 phút đọc và so sánh hai bài, 10 phút nghỉ">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Slide 4: Học nhóm qua Google Docs"
+              data-src="anh/pomodoro/slide-4.png"
+              data-caption="Slide 4: Học nhóm qua Google Docs · 25 phút cùng làm, 5 phút nghỉ">
+              <img src="anh/pomodoro/slide-4.png"
+                alt="Slide 4: Học nhóm qua Google Docs · 25 phút cùng làm, 5 phút nghỉ">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Slide 5: Chuẩn bị trước giờ học"
+              data-src="anh/pomodoro/slide-5.png"
+              data-caption="Slide 5: Chuẩn bị trước giờ học · 3 việc cần làm, 2 nguồn gây nhiễu">
+              <img src="anh/pomodoro/slide-5.png"
+                alt="Slide 5: Chuẩn bị trước giờ học · 3 việc cần làm, 2 nguồn gây nhiễu">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+          </div>
+        </figure>
+      </section>
+    </article>
+
+    <!-- BÀI 6 -->
+    <article class="project-article" id="bai-6">
+      <div class="printonly">Trọng　 /　 Quản lý thông tin　 ·　 <a
+          href="https://hanoi-mystery-box.github.io/portfolio-ta-huu-trong/">hanoi-mystery-box.github.io/portfolio-ta-huu-trong/</a></div>
+      <div class="article-head">
+        <p class="tag">Bài 6 &middot; Mục 6.4 &middot; Bài tập 4</p>
+        <h2>Sử dụng AI có trách nhiệm</h2>
+      </div>
+
+      <div class="article-body">
+        <div>
+          <div class="goal-box">
+            <p><b>Mục tiêu.</b> Đặt giới hạn cho việc dùng AI trong học tập và kiểm tra từng trích dẫn trước khi sử
+              dụng.</p>
+          </div>
+
+          <p>Khi xem lại tổng quan về nhận thức thuật toán, tôi loại con số “75% sinh viên Đông Nam Á” vì chưa có báo
+            cáo gốc. Tra được bài Gran, Booth và Bucher chỉ xác nhận thông tin thư mục. Để dùng một tỷ lệ, còn phải kiểm
+            tra mẫu, câu hỏi khảo sát và bảng kết quả.</p>
+
+          <h3>Sáu nguyên tắc cá nhân</h3>
+          <ol class="principles">
+            <li>Tự đọc và phác thảo trong 20–30 phút trước khi hỏi AI.</li>
+            <li>Đọc quy định từng học phần. Hỏi giảng viên nếu phạm vi cho phép chưa rõ.</li>
+            <li>Viết lại bằng lập luận mình có thể giải thích.</li>
+            <li>Đối chiếu tác giả, năm, DOI và dữ liệu với bản gốc.</li>
+            <li>Lưu câu lệnh, ghi rõ công cụ và phần được hỗ trợ.</li>
+            <li>Loại thông tin cá nhân và tài liệu nội bộ trước khi nhập dữ liệu.</li>
+          </ol>
+
+          <p>Để thực hiện yêu cầu liêm chính, tôi tách phần AI gợi ý khỏi phần đã kiểm chứng. Nếu quy định học phần giới
+            hạn công cụ, tôi ưu tiên quy định đó. <a
+              href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research">Hướng dẫn của
+              UNESCO</a> là tài liệu tham khảo bổ sung.</p>
+
+          <div class="links">
+            <a href="bai-6.pdf">Xem bài 6 dạng PDF</a>
+            <a href="nguyen-tac-ai.pptx">Tải PowerPoint</a>
+            <a class="back-toc" href="#muc-luc">&uarr; Mục lục</a>
+          </div>
+        </div>
+
+        <figure class="gallery" data-title="Bài 6">
+          <div class="gallery-topbar">
+            <span class="gallery-label">Minh chứng Bài 6</span>
+            <span>05 ảnh</span>
+          </div>
+          <button type="button" class="gallery-stage" aria-label="Phóng to ảnh đang xem của Bài 6">
+            <img class="gallery-main-img" src="anh/6-3.jpg"
+              alt="Gemini · Lần đối chiếu lại tài liệu và số liệu thiếu nguồn">
+            <span class="zoom-hint" aria-hidden="true">Bấm để phóng to</span>
+          </button>
+          <figcaption class="gallery-caption" aria-live="polite">Gemini · Lần đối chiếu lại tài liệu và số liệu thiếu
+            nguồn</figcaption>
+          <div class="gallery-controls">
+            <button type="button" class="gallery-btn gallery-prev" aria-label="Ảnh trước của Bài 6">&larr;
+              Trước</button>
+            <span class="gallery-count" aria-live="polite">1 / 5</span>
+            <button type="button" class="gallery-btn gallery-next" aria-label="Ảnh tiếp theo của Bài 6">Tiếp
+              &rarr;</button>
+          </div>
+          <div class="thumb-strip" role="group" aria-label="Chọn ảnh minh chứng Bài 6">
+            <button type="button" class="thumb is-active" aria-pressed="true"
+              aria-label="Bài 6 - Ảnh 1: Gemini kiểm chứng số liệu" data-src="anh/6-3.jpg"
+              data-caption="Gemini · Lần đối chiếu lại tài liệu và số liệu thiếu nguồn">
+              <img src="anh/6-3.jpg" alt="Gemini · Lần đối chiếu lại tài liệu và số liệu thiếu nguồn">
+              <span class="thumb-index" aria-hidden="true">1</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 6 - Ảnh 2: Tra bài báo trên Google Scholar" data-src="anh/6-scholar.jpg"
+              data-caption="Google Scholar · Tra cứu bài báo gốc của Gran, Booth và Bucher">
+              <img src="anh/6-scholar.jpg" alt="Google Scholar · Tra cứu bài báo gốc của Gran, Booth và Bucher">
+              <span class="thumb-index" aria-hidden="true">2</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 6 - Ảnh 3: Trích dẫn chuẩn APA"
+              data-src="anh/6-cite.jpg"
+              data-caption="Google Scholar · Đối chiếu thông tin thư mục và trích dẫn chuẩn APA">
+              <img src="anh/6-cite.jpg" alt="Google Scholar · Đối chiếu thông tin thư mục và trích dẫn chuẩn APA">
+              <span class="thumb-index" aria-hidden="true">3</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false" aria-label="Bài 6 - Ảnh 4: Bản tóm tắt infographic"
+              data-src="anh/6-4.jpg"
+              data-caption="Infographic tóm tắt quy tắc sử dụng AI có trách nhiệm trong học tập và nghiên cứu">
+              <img src="anh/6-4.jpg"
+                alt="Infographic tóm tắt quy tắc sử dụng AI có trách nhiệm trong học tập và nghiên cứu">
+              <span class="thumb-index" aria-hidden="true">4</span>
+            </button>
+            <button type="button" class="thumb" aria-pressed="false"
+              aria-label="Bài 6 - Ảnh 5: Tài liệu hướng dẫn UNESCO" data-src="anh/6-1.jpg"
+              data-caption="Hướng dẫn của UNESCO về AI tạo sinh trong giáo dục và nghiên cứu">
+              <img src="anh/6-1.jpg" alt="Hướng dẫn của UNESCO về AI tạo sinh trong giáo dục và nghiên cứu">
+              <span class="thumb-index" aria-hidden="true">5</span>
+            </button>
+          </div>
+        </figure>
+      </div>
+    </article>
+
+    <div class="foot-cta">
+      <a class="action" href="tong-ket.html">Đọc tổng kết</a>
+      <a class="action-secondary" href="#muc-luc">&uarr; Về đầu trang</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-meta">
+      <strong>Trọng &middot; Quản lý thông tin &middot; 2026</strong>
+      <span class="footer-credit">Thiết kế và lập trình bản web mới: Antigravity &middot; Kiểm tra và triển khai:
+        Codex</span>
+    </div>
+    <a class="footer-link" href="ho-so.pdf">Tải hồ sơ PDF</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Xem ảnh minh chứng phóng to">
+    <div class="lightbox-inner">
+      <div class="lightbox-top">
+        <span class="lightbox-status" aria-live="polite">Bài 1 &middot; 1 / 17</span>
+        <button type="button" class="lightbox-close" aria-label="Đóng chế độ xem ảnh lớn">&times; Đóng</button>
+      </div>
+      <div class="lightbox-stage">
+        <img class="lightbox-img" src="anh/b1-01.png" alt="Biểu tượng File Explorer trên thanh tác vụ Windows">
+      </div>
+      <div class="lightbox-bottom">
+        <p class="lightbox-caption" aria-live="polite">Biểu tượng File Explorer trên thanh tác vụ Windows</p>
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-btn lightbox-prev" aria-label="Ảnh trước khi phóng to">&larr;
+            Trước</button>
+          <button type="button" class="lightbox-btn lightbox-next" aria-label="Ảnh tiếp theo khi phóng to">Tiếp
+            &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="xem.js"></script>
+</body>
+
+</html>
